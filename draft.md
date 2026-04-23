@@ -2,15 +2,11 @@ RLVR is in every post-training paper and almost nowhere in production stacks out
 
 
 
-Chris Alexiuk — Product Research Engineer at NVIDIA — used RLVR and DPO to post-train Llama Nemotron Super v1.5 this year. Reading an RLVR paper and shipping GRPO in production are two different jobs. Chris has done both.
+Chris Alexiuk — Product Research Engineer at NVIDIA and co-founder of AI Makerspace — used RLVR and DPO to post-train Llama Nemotron Super v1.5 this year. Reading an RLVR paper and shipping GRPO in production are two different jobs. Chris has done both.
 
 
 
 At AI Council 2026 he's giving the talk I wish more people would. “RLVR in Practice: From Synthetic Data to GRPO”, on the Model Systems track. How a verifier gets designed so the model can't game it. What separates synthetic data that teaches from data that just pads. How to know your RL environment isn't quietly drifting three days into a run.
-
-
-
-Chris also co-founded AI Makerspace, where he teaches working engineers to ship LLMs in production. No hand-waving.
 
 
 
