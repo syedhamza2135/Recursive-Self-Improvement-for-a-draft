@@ -10,7 +10,7 @@ At AI Council 2026 he's giving the talk I wish more people would. “RLVR in Pra
 
 
 
-Chris also co-founded AI Makerspace, where he's spent the last couple of years teaching working engineers how to ship LLMs in production. It shows in how he explains this stuff. No hand-waving.
+Chris also co-founded AI Makerspace, where he teaches working engineers to ship LLMs in production. No hand-waving.
 
 
 
