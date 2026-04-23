@@ -1,4 +1,4 @@
-RLVR is everywhere in papers and nowhere in practice. Every post-training team I talk to is trying to get it working. Not many have a pipeline they actually trust.
+RLVR is everywhere in papers and nowhere in practice. The failure isn't the algorithm — most teams can't build a verifier the model can't game.
 
 
 
