@@ -16,3 +16,5 @@ Chris also co-founded AI Makerspace, where he's spent the last couple of years t
 
 AI Council, May 12–14 in SF.
 
+What's the RLVR failure mode no paper warned you about?
+
