@@ -2,7 +2,7 @@ RLVR is in every post-training paper and almost nowhere in production stacks out
 
 
 
-Chris Alexiuk — Product Research Engineer at NVIDIA — used RLVR and DPO to post-train Llama Nemotron Super v1.5 this year. Reading an RLVR paper and shipping RLVR are two different jobs. Chris has done both.
+Chris Alexiuk — Product Research Engineer at NVIDIA — used RLVR and DPO to post-train Llama Nemotron Super v1.5 this year. Reading an RLVR paper and shipping GRPO in production are two different jobs. Chris has done both.
 
 
 
@@ -16,5 +16,5 @@ Chris also co-founded AI Makerspace, where he teaches working engineers to ship 
 
 AI Council, May 12–14 in SF.
 
-Was it verifier design, synthetic data quality, or environment drift that first broke your RLVR pipeline?
+Which hit you first in your last RLVR run — verifier gaming, bad synthetic data, or silent environment drift — and how far in were you when you caught it?
 
