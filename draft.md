@@ -1,4 +1,4 @@
-RLVR is in every post-training paper and almost nowhere in production stacks outside a frontier lab. The failure isn't the algorithm — most teams find out their verifier is broken three days into a run.
+Most RLVR teams don't find out their verifier is broken until three days into a run. The technique is in every post-training paper — almost none explain how to build a verifier the model can't game.
 
 
 
