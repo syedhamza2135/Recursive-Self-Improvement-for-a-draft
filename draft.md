@@ -2,7 +2,7 @@ RLVR is in every post-training paper and almost nowhere in production stacks out
 
 
 
-Chris Alexiuk is Product Research Engineer at NVIDIA and was on the NVIDIA team that used RLVR and DPO to post-train Llama Nemotron Super v1.5 earlier this year. Reading an RLVR paper and shipping RLVR are two different jobs. Chris has done both.
+Chris Alexiuk — Product Research Engineer at NVIDIA — used RLVR and DPO to post-train Llama Nemotron Super v1.5 this year. Reading an RLVR paper and shipping RLVR are two different jobs. Chris has done both.
 
 
 
