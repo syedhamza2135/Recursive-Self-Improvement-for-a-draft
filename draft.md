@@ -1,1 +1,16 @@
-[Paste your LinkedIn draft here. Replace this entire file — every line of it — with the draft you want the agent to iteratively improve.]
+Most RLVR teams don't find out their verifier is broken until three days into a run. The technique is in every post-training paper — almost none explain how to build a verifier the model can't game.
+
+
+
+Chris Alexiuk — Product Research Engineer at NVIDIA and co-founder of AI Makerspace — used RLVR and DPO to post-train Llama Nemotron Super v1.5 this year. Reading an RLVR paper and shipping GRPO in production are two different jobs. Chris has done both.
+
+
+
+At AI Council 2026 he's giving the talk I wish more people would. “RLVR in Practice: From Synthetic Data to GRPO”, on the Model Systems track. How a verifier gets designed so the model can't game it. What separates synthetic data that teaches from data that just pads. How to know your RL environment isn't quietly drifting three days into a run.
+
+
+
+AI Council, May 12–14 in SF.
+
+Which hit you first in your last RLVR run — verifier gaming, bad synthetic data, or silent environment drift — and how far in were you when you caught it?
+
