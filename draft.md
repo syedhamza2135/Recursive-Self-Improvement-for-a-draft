@@ -16,5 +16,5 @@ Chris also co-founded AI Makerspace, where he teaches working engineers to ship 
 
 AI Council, May 12–14 in SF.
 
-What's the RLVR failure mode no paper warned you about?
+Was it verifier design, synthetic data quality, or environment drift that first broke your RLVR pipeline?
 
