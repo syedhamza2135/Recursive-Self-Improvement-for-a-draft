@@ -1,4 +1,4 @@
-RLVR is in every post-training paper and almost nowhere in production stacks outside a frontier lab. The failure isn't the algorithm — most teams can't build a verifier the model can't game.
+RLVR is in every post-training paper and almost nowhere in production stacks outside a frontier lab. The failure isn't the algorithm — most teams find out their verifier is broken three days into a run.
 
 
 
